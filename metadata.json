@@ -1,0 +1,5 @@
+{
+  "name": "Zyntra Agent Platform",
+  "description": "An interface for tasking and interacting with Zyntra, an ecosystem of intelligent autonomous agents. Execute tasks, monitor progress, and leverage AI to achieve your objectives.",
+  "requestFramePermissions": []
+}
